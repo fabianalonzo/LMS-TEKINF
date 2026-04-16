@@ -12,9 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('intentos_evaluaciones', function (Blueprint $table) {
-            $table->id('idintento');
-            $table->foreignId('idevaluacion')->constrained('evaluaciones');
-            $table->foreignId('idmatricula')->constrained('matriculas');
+            $table->id('id');
+            $table->foreignId('evaluaciones_id')->constrained('evaluaciones');
+            $table->foreignId('matriculas_id')->constrained('matriculas');
             $table->integer('puntaje')->nullable();
         });
     }

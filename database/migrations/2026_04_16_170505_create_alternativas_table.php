@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('alternativas', function (Blueprint $table) {
-            $table->id('idalternativa');
-            $table->foreignId('idpregunta')->constrained('preguntas');
+            $table->id('id');
+            $table->foreignId('preguntas_id')->constrained('preguntas');
             $table->text('texto');
             $table->boolean('es_correcta');
         });

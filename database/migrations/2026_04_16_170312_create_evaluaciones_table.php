@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('evaluaciones', function (Blueprint $table) {
-            $table->id('idevaluacion');
-            $table->foreignId('idcurso')->constrained('cursos');
+            $table->id('id');
+            $table->foreignId('cursos_id')->constrained('cursos');
             $table->string('titulo');
             $table->integer('intentos_permitidos');
         });

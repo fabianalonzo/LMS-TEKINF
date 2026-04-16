@@ -12,8 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('horarios', function (Blueprint $table) {
-            $table->id('idhorario');
-            $table->foreignId('idcapacitacion')->constrained('capacitaciones');
+            $table->id('id');
+            $table->foreignId('capacitaciones_id')->constrained('capacitaciones');
             $table->date('fecha');
             $table->time('inicio');
             $table->time('fin');

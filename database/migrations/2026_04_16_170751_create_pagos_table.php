@@ -12,9 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('pagos', function (Blueprint $table) {
-            $table->id('idpago');
-            $table->foreignId('idmatricula')->constrained('matriculas');
-            $table->foreignId('idmetodo')->constrained('metodos_pago');
+            $table->id('id');
+            $table->foreignId('matriculas_id')->constrained('matriculas');
+            $table->foreignId('metodos_pago_id')->constrained('metodos_pago');
             $table->decimal('monto', 8, 2);
             $table->date('fecha');
         });
